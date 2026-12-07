@@ -112,3 +112,10 @@
 .hstats a.alert { color: inherit; box-shadow: var(--card-shadow), inset 0 0 0 1.5px rgba(255, 107, 107, .55); transition: transform .2s; }
 .hstats a.alert b { color: #ff8f8f; }
 .hstats a.alert:hover { transform: translateY(-2px); }
+
+/* кликабельные источники в сравнении */
+.vs-hint { font-size: 13px; color: var(--on-dark-2); margin: 0 0 8px; }
+.vs-r a { color: inherit; text-decoration: underline; text-decoration-color: rgba(53, 171, 255, .55); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+.vs-r a:hover { text-decoration-color: var(--blue); }
+.shot figcaption a { display: inline; background: none; margin: 0; border-radius: 0; overflow: visible; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.proof .shot > a img { width: 100%; margin: 0; border-radius: 0; }
